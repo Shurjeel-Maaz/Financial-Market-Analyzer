@@ -1,0 +1,24 @@
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments & local envs
+.env
+.venv/
+venv/
+env/
+
+# Streamlit local secrets & cache
+.streamlit/secrets.toml
+.streamlit/
+
+# Colab & tunneling artifacts
+cloudflared
+cloudflared-linux-amd64
+*.log
+
+# OS / IDE files
+.DS_Store
+.vscode/
+.idea/
